@@ -1,6 +1,6 @@
 # HubLink — Acceptance & Verification Checklist
 
-**Pair Members:** Brent Marcus C. Ocaya & Partner's Full Name  
+**Pair Members:** Brent Marcus C. Ocaya & Darryl Macarandan
 **Test Environment:** Local HubLink Service (`http://127.0.0.1:5081`)
 
 | ID | Acceptance Scenario | Status | How It Was Verified |
